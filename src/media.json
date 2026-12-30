@@ -1,0 +1,54 @@
+[
+ {
+  "id": "001",
+  "kind": "photo",
+  "w": 1800,
+  "h": 1200,
+  "syncorb": false
+ },
+ {
+  "id": "002",
+  "kind": "photo",
+  "role": "hero",
+  "w": 1800,
+  "h": 1200,
+  "place": "Shanghai",
+  "syncorb": false
+ },
+ {
+  "id": "003",
+  "kind": "photo",
+  "w": 1013,
+  "h": 1800,
+  "syncorb": false
+ },
+ {
+  "id": "004",
+  "kind": "photo",
+  "role": "portrait",
+  "w": 1350,
+  "h": 1800,
+  "syncorb": false
+ },
+ {
+  "id": "005",
+  "kind": "photo",
+  "w": 839,
+  "h": 1800,
+  "syncorb": true
+ },
+ {
+  "id": "006",
+  "kind": "photo",
+  "w": 839,
+  "h": 1800,
+  "syncorb": true
+ },
+ {
+  "id": "007",
+  "kind": "photo",
+  "w": 839,
+  "h": 1800,
+  "syncorb": true
+ }
+]
