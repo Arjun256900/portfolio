@@ -210,7 +210,7 @@ const skills = [
   ],
   [
     "Mobile",
-    "Flutter, Dart, Kotlin, native Android, BLoC, Riverpod, GetX, SQLite",
+    "Flutter, Dart, Kotlin, native Android",
   ],
 ];
 export const Skills = () => (
